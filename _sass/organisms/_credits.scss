@@ -58,7 +58,7 @@
   flex: none;
   object-fit: contain;
 }
-.credit__logo--wordmark { height: 24px; max-width: 120px; } // logo dat zelf de naam is, zoals ICATT
+.credit__logo--wordmark { height: 24px; max-width: 240px; } // logo dat zelf de naam is, zoals ICATT
 a.credit:hover .credit__name,
 a.credit:focus-visible .credit__name {
   text-decoration: underline;

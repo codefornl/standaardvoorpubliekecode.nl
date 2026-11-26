@@ -7,7 +7,7 @@
       {% for credit in group.credits %}
       <li>
         {% if credit.url %}<a class="credit" href="{{ credit.url }}">{% else %}<span class="credit">{% endif %}
-          {% if credit.logo %}<img class="credit__logo{% if credit.logo_is_name %} credit__logo--wordmark{% endif %}" src="{{ credit.logo }}" alt="">{% endif %}
+          {% if credit.logo %}<img class="credit__logo{% if credit.logo_is_name %} credit__logo--wordmark{% endif %}" src="{{ credit.logo }}"{% if credit.logo_height %} style="height: {{ credit.logo_height }}px"{% endif %} alt="">{% endif %}
           <span class="credit__name{% if credit.logo_is_name %} visually-hidden{% endif %}">{{ credit.name }}</span>
         {% if credit.url %}</a>{% else %}</span>{% endif %}
       </li>

@@ -1,6 +1,6 @@
 # Aftiteling in de footer.
-# Per groep een rol en de namen. "url" en "logo" zijn optioneel. Zet "logo_is_name: true" als het logo zelf de naam toont. "logo" is optioneel: een wit (monochroom) PNG of SVG met transparante achtergrond.
-# Gebruik geen Rijkslogo voor ministeries: dat is alleen voor de overheid zelf.
+# Per groep een rol en de namen. "url" en "logo" zijn optioneel. Zet "logo_is_name: true" als het logo zelf de naam toont, en eventueel "logo_height" (in px) om een woordmerk optisch gelijk te trekken. "logo" is optioneel: een wit (monochroom) PNG of SVG met transparante achtergrond.
+# Voor ministeries alleen het witte beeldmerk van de Rijksoverheid, zonder woordmerk.
 
 - role: Organisatie meetups
   credits:
@@ -11,6 +11,10 @@
       url: https://www.icatt.nl
       logo: /assets/img/credits/icatt.svg
       logo_is_name: true   # het logo is een woordmerk: naam alleen voor schermlezers
+    - name: code.overheid.nl
+      url: https://code.overheid.nl
+      logo: /assets/img/credits/code-overheid.png
+      logo_is_name: true   # het logo is een woordmerk: naam alleen voor schermlezers
 
 - role: Nederlandse vertaling
   credits:
@@ -19,9 +23,15 @@
       logo: /assets/img/credits/opensourcewerken.png
     - name: Ministerie van BZK
       url: https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties
+      logo: /assets/img/credits/ministerie-van-bzk.svg
     - name: Code for NL
       url: https://www.codefor.nl
       logo: /assets/img/credits/codefornl.png
+      logo_is_name: true   # het logo is een woordmerk: naam alleen voor schermlezers
+      logo_height: 34      # letters staan in een blok met tekens ervoor: groter zodat ze even hoog ogen als de andere namen
+    - name: developer.overheid.nl
+      url: https://developer.overheid.nl
+      logo: /assets/img/credits/developer-overheid.svg
 
 - role: Oorspronkelijke standaard
   credits:
@@ -31,3 +41,6 @@
     - name: Standard for Public Code community
       url: https://www.standardforpubliccode.org
       logo: /assets/img/credits/standard-for-public-code.png
+    - name: and contributors
+      url: https://www.standardforpubliccode.org/AUTHORS.html
+      logo: /assets/img/credits/heart.svg
